@@ -1,4 +1,7 @@
-**⚠️ 本Wiki暂停更新，最新内容请参考[二期模型相关Wiki](https://github.com/ymcui/Chinese-LLaMA-Alpaca-2/wiki)**
+## ⚠️ 本Wiki暂停更新，最新内容请参考三期项目：https://github.com/ymcui/Chinese-LLaMA-Alpaca-3
+
+### ⚠️ No more updating, check our latest project: https://github.com/ymcui/Chinese-LLaMA-Alpaca-3
+
 
 ## 中文文档
 
